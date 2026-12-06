@@ -7,9 +7,11 @@ tested on low spec hardware to be smooth
 # DOWNLOAD
 download prebuilt here:  https://ro-inc.xyz/software/RMPLAYER/
 
-# REQUIREMENT
+# REQUIREMENT TO RUN
 * Windows
 * .NET Framework4.0
+
+# REQUIREMENT TO BUILD
 * MSVC 110 toolset
 * Visual Studio 2012
 
