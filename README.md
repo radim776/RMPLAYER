@@ -1,2 +1,17 @@
 # RMPLAYER
-RMPLAYER is music player. download here  https://ro-inc.xyz/software/RMPLAYER/
+RMPLAYER is a Windows music player
+it is made in C# .NET Framework 4.0 with C++ backend with DirectX9 with custom rendering for user interface
+it can play MP3 and other formats
+tested on low spec hardware to be smooth
+
+# DOWNLOAD
+download prebuilt here:  https://ro-inc.xyz/software/RMPLAYER/
+
+# REQUIREMENT
+* Windows
+* .NET Framework4.0
+* MSVC 110 toolset
+* Visual Studio 2012
+
+# LICENSE
+MIT
