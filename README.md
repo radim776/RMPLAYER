@@ -8,7 +8,7 @@ tested on low spec hardware to be smooth
 download prebuilt here:  https://ro-inc.xyz/software/RMPLAYER/
 
 # REQUIREMENT TO RUN
-* Windows
+* Windows xp SP3 or later
 * .NET Framework4.0
 
 # REQUIREMENT TO BUILD
